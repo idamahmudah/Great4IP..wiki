@@ -1,1 +1,1 @@
-Welcome to the Great4IP. wiki!![](http://imgur.com/Pi7zM3b)
+![](http://i.imgur.com/Pi7zM3b.png)
