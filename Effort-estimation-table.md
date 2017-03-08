@@ -1,2 +1,1 @@
-Welcome to the Great4IP. wiki!
-![](https://drive.google.com/drive/my-drive)
+Welcome to the Great4IP. wiki!![](http://imgur.com/Pi7zM3b)
